@@ -1,0 +1,45 @@
+html {
+    scroll-behavior: smooth;
+}
+
+h2 {
+    scroll-margin-top: 20px;
+}
+
+.t1 {
+    background-color: aliceblue;
+}
+
+.t2 {
+    background-color: rgb(207, 146, 4);
+}
+
+.t3 {
+    border: 1px solid;
+    width: 250px;
+    height: 25px;
+    background-color: aliceblue;
+}
+
+.t3 img {
+    vertical-align: middle;
+    margin-right: 5px;
+}
+
+.t3 ol {
+    padding-left: 30px;
+    margin: 10px 0 0 0;
+}
+
+.t3 li {
+    text-align: left;
+}
+
+.t4 {
+    color: aliceblue;
+    font-size: 16px;
+}
+
+table {
+    margin: 0 auto;
+}
